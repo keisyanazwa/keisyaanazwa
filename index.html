@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Keisya Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- INTRO SCREEN -->
+
+<div id="intro">
+
+<div class="intro-circle">
+
+<video autoplay muted playsinline>
+
+<source src="images/intro.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+</div>
+
+
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+Keisya Anazwa Octa Reviandy
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li class="about-hover">
+
+<a href="about.html">About</a>
+
+<div class="about-tooltip">
+Skills & Credentials
+</div>
+
+</li>
+<li><a href="education.html">Education</a></li>
+<li><a href="experiences.html">Experiences</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Hi, I'm <span>Keisya</span>
+</h1>
+
+<h2>
+Full-Stack Developer | ML & Data Enthusiast
+</h2>
+
+<p>
+I am a Full-Stack Developer who enjoys building modern and scalable web applications. I also have a strong interest in Machine Learning and data-driven technologies, and I enjoy exploring how data and intelligent systems can be integrated into real-world solutions.
+</p>
+
+
+
+<!-- MAIN BUTTONS -->
+
+<div class="buttons">
+
+<a href="projects.html" class="btn-primary">
+View Projects
+</a>
+
+<a href="#" class="btn-outline" onclick="openContact(); return false;">
+Contact Me
+</a>
+
+</div>
+
+
+
+<!-- CV BUTTONS -->
+
+<div class="cv-link-container">
+
+<a href="documents\CV Keisya Anazwa.pdf" target="_blank" class="cv-link">
+View Curriculum Vitae
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- CONTACT POPUP -->
+
+<div id="contactPopup" class="contact-popup">
+
+<div class="contact-box">
+
+<span class="close-btn" onclick="closeContact()">
+✕
+</span>
+
+<h3>Contact Me</h3>
+
+<div class="contact-grid">
+
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/6283172673146" target="_blank" class="contact-item">
+
+<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+
+<p>WhatsApp</p>
+
+</a>
+
+
+
+<!-- INSTAGRAM -->
+
+<a href="https://instagram.com/usernamekamu" target="_blank" class="contact-item">
+
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+
+<p>Instagram</p>
+
+</a>
+
+
+
+<!-- LINKEDIN -->
+
+<a href="https://linkedin.com/in/usernamekamu" target="_blank" class="contact-item">
+
+<img src="https://cdn-icons-png.flaticon.com/512/174/174857.png">
+
+<p>LinkedIn</p>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<script>
+
+/* CONTACT POPUP */
+
+function openContact(){
+
+document.getElementById("contactPopup").style.display = "flex";
+
+}
+
+function closeContact(){
+
+document.getElementById("contactPopup").style.display = "none";
+
+}
+
+
+/* INTRO AUTO CLOSE */
+
+window.addEventListener("load", function(){
+
+setTimeout(function(){
+
+document.getElementById("intro").style.display = "none";
+
+}, 3000);
+
+});
+
+</script>
+
+</body>
+</html>

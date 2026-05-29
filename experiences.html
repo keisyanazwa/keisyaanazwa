@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Experiences - Keisya Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="experiences.css">
+
+</head>
+
+<body>
+
+
+<!-- WORK EXPERIENCE -->
+
+<section class="experience-section">
+
+<h1 class="section-title">
+Work & Internship Experience
+</h1>
+
+<div class="experience-grid">
+
+
+<!-- CARD 1 -->
+
+<div class="experience-card">
+
+<div class="slider">
+
+<div class="slides">
+
+<img src="images/work.png">
+
+</div>
+
+</div>
+
+<div class="exp-content">
+
+<h3>Full-Stack Developer</h3>
+
+<div class="exp-org">
+Inklusi Pemuda Indonesia
+</div>
+
+<div class="exp-year">
+March 2026 - Present
+</div>
+
+<p>
+Participated in Bangkit Academy led by Google, GoTo, and Traveloka. Focused on machine learning, data processing, and AI model development.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CARD 2 -->
+
+<div class="experience-card">
+
+<div class="single-image">
+
+<img src="images/intern_diskominfo.jpeg">
+
+</div>
+
+<div class="exp-content">
+
+<h3>Web Developer Intern</h3>
+
+<div class="exp-org">
+Dinas Komunikasi, Informatika, Statistik, dan Persandian Kota Semarang
+</div>
+
+<div class="exp-year">
+May 2025 - June 2025
+</div>
+
+<p>
+Developed website features and improved UI/UX design using HTML, CSS, and JavaScript.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- VOLUNTEER EXPERIENCE -->
+
+<section class="experience-section">
+
+<h1 class="section-title">
+Volunteer & Organization
+</h1>
+
+<div class="experience-grid">
+
+
+<!-- CARD 3 -->
+
+<div class="experience-card">
+
+<div class="slider">
+
+<div class="slides">
+
+<img src="images/himpunan_1.jpeg">
+<img src="images/himpunan_2.jpeg">
+<img src="images/himpunan_3.jpg">
+
+</div>
+
+</div>
+
+<div class="exp-content">
+
+<h3>President</h3>
+
+<div class="exp-org">
+Himpunan Mahasiswa Teknik Informatika Universitas Islam Sultan Agung (UNISSULA)
+</div>
+
+<div class="exp-year">
+December 2024 - January 2026
+</div>
+
+<p>
+Led organizational programs, strengthened collaboration between students and the university, and supported the development of academic and non-academic activities for Informatics Engineering students.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CARD 4 -->
+
+<div class="experience-card">
+
+<div class="slider">
+
+<div class="slides">
+
+<img src="images/permikomnas_1.jpeg">
+<img src="images/permikomnas_2.jpeg">
+<img src="images/permikomnas_3.jpeg">
+
+</div>
+
+</div>
+
+<div class="exp-content">
+
+<h3>Staff of Public Relation Division</h3>
+
+<div class="exp-org">
+Perhimpunan Mahasiswa Informatika dan Komputer Nasional - Wilayah VII Jawa Tengah
+</div>
+
+<div class="exp-year">
+June 2024 - February 2025
+</div>
+
+<p>
+Managed communication and collaboration activities, expanded organizational networks, and supported public relation programs across regional informatics student organizations.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CARD 5 -->
+
+<div class="experience-card">
+
+<div class="slider">
+
+<div class="slides">
+
+<img src="images/uiux_1.jpeg">
+<img src="images/uiux_2.jpeg">
+<img src="images/uiux_3.jpeg">
+
+</div>
+
+</div>
+
+<div class="exp-content">
+
+<h3>UI/UX Designer</h3>
+
+<div class="exp-org">
+Digital Innovation Community
+</div>
+
+<div class="exp-year">
+2025 - Present
+</div>
+
+<p>
+Designed modern and user-friendly interfaces for digital platforms while improving overall user experience and accessibility.
+</p>
+
+</div>
+
+</div>
+
+
+
+<!-- CARD 6 -->
+
+<div class="experience-card">
+
+<div class="slider">
+
+<div class="slides">
+
+<img src="images/project_1.jpeg">
+<img src="images/project_2.jpeg">
+<img src="images/project_3.jpeg">
+
+</div>
+
+</div>
+
+<div class="exp-content">
+
+<h3>Project Coordinator</h3>
+
+<div class="exp-org">
+Technology Community
+</div>
+
+<div class="exp-year">
+2024 - Present
+</div>
+
+<p>
+Coordinated project execution, managed teamwork communication, and ensured smooth implementation of technology-based activities and events.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<!-- BACK BUTTON -->
+
+<div class="experience-button">
+
+<a href="index.html" class="btn-primary">
+← Back to Home
+</a>
+
+</div>
+
+</section>
+
+
+
+<script>
+
+/* IMAGE SLIDER */
+
+document.querySelectorAll(".slider").forEach(slider => {
+
+let slides = slider.querySelector(".slides")
+
+let images = slides.querySelectorAll("img")
+
+let index = 0
+
+setInterval(() => {
+
+index++
+
+if(index >= images.length){
+index = 0
+}
+
+slides.style.transform = `translateX(-${index * 100}%)`
+
+}, 2500)
+
+})
+
+</script>
+
+</body>
+</html>
